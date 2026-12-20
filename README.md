@@ -1,7 +1,7 @@
 # PharmaPredict - Medicine Demand Forecasting and Inventory Intelligence
 
 Air University, Kamra Campus | Department of Computer Science | Data Science (BSCS-F23, VII) | Instructor: Mustajab Hussain
-Group: **<Member 1 - Reg. No.>, <Member 2 - Reg. No.>, <Member 3 - Reg. No.>**  (edit before submission)
+Group: **<Usman Ali - 235148>, <M. Awais - 235167>, <Shafqaat Ahmed - 230450>**
 
 Forecasts **next-week unit demand for 8 pharmaceutical (ATC) drug classes** from 2014-2019 pharmacy point-of-sale data and turns the forecast into a reorder point / suggested order. Results are explored in a Streamlit app and a Power BI report.
 
