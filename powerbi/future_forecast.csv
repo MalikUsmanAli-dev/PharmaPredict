@@ -1,0 +1,65 @@
+week_start,drug,horizon_weeks,forecast,lower_95,upper_95,model,description
+2019-10-07,M01AB,1,36.68743444891035,21.479943272298634,51.89492562552207,Linear Regression,Anti-inflammatory (acetic acid derivatives)
+2019-10-14,M01AB,2,38.308558457638654,16.801918186005185,59.815198729272126,Linear Regression,Anti-inflammatory (acetic acid derivatives)
+2019-10-21,M01AB,3,37.316802267980385,10.976654894433484,63.65694964152729,Linear Regression,Anti-inflammatory (acetic acid derivatives)
+2019-10-28,M01AB,4,38.80145944831817,8.386477095094733,69.2164418015416,Linear Regression,Anti-inflammatory (acetic acid derivatives)
+2019-11-04,M01AB,5,36.77946745610572,2.7744834179736557,70.78445149423779,Linear Regression,Anti-inflammatory (acetic acid derivatives)
+2019-11-11,M01AB,6,37.531885893559675,0.28129224298358935,74.78247954413575,Linear Regression,Anti-inflammatory (acetic acid derivatives)
+2019-11-18,M01AB,7,36.86482958899737,0.0,77.10006930752101,Linear Regression,Anti-inflammatory (acetic acid derivatives)
+2019-11-25,M01AB,8,37.56940727741538,0.0,80.58268782068231,Linear Regression,Anti-inflammatory (acetic acid derivatives)
+2019-10-07,M01AE,1,28.20923630567424,9.950850249016916,46.46762236233156,Linear Regression,Anti-inflammatory (propionic acid derivatives)
+2019-10-14,M01AE,2,28.897106799621454,3.0758496112528526,54.71836398799006,Linear Regression,Anti-inflammatory (propionic acid derivatives)
+2019-10-21,M01AE,3,28.80876778167678,0.0,60.43322009601442,Linear Regression,Anti-inflammatory (propionic acid derivatives)
+2019-10-28,M01AE,4,29.31423989079817,0.0,65.83101200411281,Linear Regression,Anti-inflammatory (propionic acid derivatives)
+2019-11-04,M01AE,5,28.148868751233113,0.0,68.97586113335322,Linear Regression,Anti-inflammatory (propionic acid derivatives)
+2019-11-11,M01AE,6,28.623571349655816,0.0,73.34730071521332,Linear Regression,Anti-inflammatory (propionic acid derivatives)
+2019-11-18,M01AE,7,29.514908760137285,0.0,77.82205760746184,Linear Regression,Anti-inflammatory (propionic acid derivatives)
+2019-11-25,M01AE,8,30.86815232015699,0.0,82.51066669689419,Linear Regression,Anti-inflammatory (propionic acid derivatives)
+2019-10-07,N02BA,1,22.200660705566406,11.419570666160658,32.98175074497215,XGBoost,Analgesic (salicylic acid derivatives)
+2019-10-14,N02BA,2,20.927322387695312,5.680558636802218,36.17408613858841,XGBoost,Analgesic (salicylic acid derivatives)
+2019-10-21,N02BA,3,22.396770477294922,3.7233747680694194,41.070166186520424,XGBoost,Analgesic (salicylic acid derivatives)
+2019-10-28,N02BA,4,21.075376510620117,0.0,42.63755658943161,XGBoost,Analgesic (salicylic acid derivatives)
+2019-11-04,N02BA,5,24.12544822692871,0.018198027271569828,48.232698426585856,XGBoost,Analgesic (salicylic acid derivatives)
+2019-11-11,N02BA,6,24.78219985961914,0.0,51.19036932716541,XGBoost,Analgesic (salicylic acid derivatives)
+2019-11-18,N02BA,7,25.557504653930664,0.0,54.081587760393816,XGBoost,Analgesic (salicylic acid derivatives)
+2019-11-25,N02BA,8,28.07386589050293,0.0,58.56739339228912,XGBoost,Analgesic (salicylic acid derivatives)
+2019-10-07,N02BE,1,283.0124029776139,194.51344298554082,371.51136296968696,Linear Regression,Analgesic/antipyretic (paracetamol-type)
+2019-10-14,N02BE,2,275.6400947393495,150.48366526264584,400.7965242160531,Linear Regression,Analgesic/antipyretic (paracetamol-type)
+2019-10-21,N02BE,3,272.4716713028098,119.1869761795339,425.7563664260857,Linear Regression,Analgesic/antipyretic (paracetamol-type)
+2019-10-28,N02BE,4,282.28812149311807,105.29020150897196,459.2860414772642,Linear Regression,Analgesic/antipyretic (paracetamol-type)
+2019-11-04,N02BE,5,271.88589222868944,73.99620174837986,469.775582708999,Linear Regression,Analgesic/antipyretic (paracetamol-type)
+2019-11-11,N02BE,6,274.86075751749155,58.08346276992978,491.6380522650533,Linear Regression,Analgesic/antipyretic (paracetamol-type)
+2019-11-18,N02BE,7,280.7944494918845,46.64821006500446,514.9406889187645,Linear Regression,Analgesic/antipyretic (paracetamol-type)
+2019-11-25,N02BE,8,291.12440346252276,40.811544509115464,541.43726241593,Linear Regression,Analgesic/antipyretic (paracetamol-type)
+2019-10-07,N05B,1,67.39482825683561,41.20911329475236,93.58054321891885,Linear Regression,Anxiolytics
+2019-10-14,N05B,2,61.631644386308054,24.599451146493855,98.66383762612224,Linear Regression,Anxiolytics
+2019-10-21,N05B,3,63.440926821383655,18.085938074538944,108.79591556822837,Linear Regression,Anxiolytics
+2019-10-28,N05B,4,62.34462031142063,9.973190387254135,114.71605023558712,Linear Regression,Anxiolytics
+2019-11-04,N05B,5,67.60906877882361,9.056030084172143,126.16210747347509,Linear Regression,Anxiolytics
+2019-11-11,N05B,6,66.27023664648647,2.1285964394195673,130.41187685355337,Linear Regression,Anxiolytics
+2019-11-18,N05B,7,66.24659593828139,0.0,135.52748563037682,Linear Regression,Anxiolytics
+2019-11-25,N05B,8,65.15861969368393,0.0,139.22300617331234,Linear Regression,Anxiolytics
+2019-10-07,N05C,1,3.7933074044001156,0.0,8.831878226651796,Random Forest,Hypnotics and sedatives
+2019-10-14,N05C,2,4.00342112401511,0.0,11.129036315820795,Random Forest,Hypnotics and sedatives
+2019-10-21,N05C,3,3.554548723845447,0.0,12.281609385519452,Random Forest,Hypnotics and sedatives
+2019-10-28,N05C,4,3.94327326839945,0.0,14.02041491290281,Random Forest,Hypnotics and sedatives
+2019-11-04,N05C,5,5.067521464650622,0.0,16.33410833265239,Random Forest,Hypnotics and sedatives
+2019-11-11,N05C,6,5.236222041848143,0.0,17.578149589240237,Random Forest,Hypnotics and sedatives
+2019-11-18,N05C,7,5.4051842081543064,0.0,18.735989567018486,Random Forest,Hypnotics and sedatives
+2019-11-25,N05C,8,5.538987597479641,0.0,19.79021798109101,Random Forest,Hypnotics and sedatives
+2019-10-07,R03,1,42.07752227783203,0.0,96.54138758062513,XGBoost,Obstructive airway disease drugs
+2019-10-14,R03,2,41.63513946533203,0.0,118.65867643580344,XGBoost,Obstructive airway disease drugs
+2019-10-21,R03,3,39.853946685791016,0.0,134.18812856681632,XGBoost,Obstructive airway disease drugs
+2019-10-28,R03,4,40.95555877685547,0.0,149.88328938244166,XGBoost,Obstructive airway disease drugs
+2019-11-04,R03,5,39.760887145996094,0.0,161.5457922804336,XGBoost,Obstructive airway disease drugs
+2019-11-11,R03,6,39.760887145996094,0.0,173.16956655751238,XGBoost,Obstructive airway disease drugs
+2019-11-18,R03,7,40.456912994384766,0.0,184.55475602489483,XGBoost,Obstructive airway disease drugs
+2019-11-25,R03,8,40.456912994384766,0.0,194.5039869353276,XGBoost,Obstructive airway disease drugs
+2019-10-07,R06,1,13.24504167171943,0.0,29.49489563347807,Linear Regression,Antihistamines (systemic)
+2019-10-14,R06,2,11.429682055433636,0.0,34.41044591473487,Linear Regression,Antihistamines (systemic)
+2019-10-21,R06,3,9.399661768720964,0.0,37.54523444606133,Linear Regression,Antihistamines (systemic)
+2019-10-28,R06,4,8.44796352538635,0.0,40.94767144890363,Linear Regression,Antihistamines (systemic)
+2019-11-04,R06,5,7.74261829075566,0.0,44.07839637369224,Linear Regression,Antihistamines (systemic)
+2019-11-11,R06,6,7.557933687151403,0.0,47.36178428820377,Linear Regression,Antihistamines (systemic)
+2019-11-18,R06,7,7.729248948240807,0.0,50.722321372171855,Linear Regression,Antihistamines (systemic)
+2019-11-25,R06,8,8.375598437911927,0.0,54.337126156514394,Linear Regression,Antihistamines (systemic)

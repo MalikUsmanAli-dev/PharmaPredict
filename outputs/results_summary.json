@@ -1,0 +1,1028 @@
+{
+  "clean_log": {
+    "raw_rows": 2106,
+    "raw_cols": 13,
+    "bad_dates": 0,
+    "duplicate_rows": 0,
+    "duplicate_dates": 0,
+    "missing_values": 0,
+    "negative_values": 0,
+    "missing_days_in_range": 0,
+    "first_day": "2014-01-02",
+    "last_day": "2019-10-08",
+    "dropped_columns": [
+      "Year",
+      "Month",
+      "Hour",
+      "Weekday Name",
+      "datum (parsed to date)"
+    ],
+    "weekly_rows": 300,
+    "weekly_first": "2014-01-06",
+    "weekly_last": "2019-09-30"
+  },
+  "eda": {
+    "share_pct": {
+      "N02BE": 49.3,
+      "N05B": 14.6,
+      "R03": 9.1,
+      "M01AB": 8.3,
+      "M01AE": 6.4,
+      "N02BA": 6.4,
+      "R06": 4.8,
+      "N05C": 1.0
+    },
+    "mean_week": {
+      "M01AB": 35.3,
+      "M01AE": 27.3,
+      "N02BA": 27.2,
+      "N02BE": 209.1,
+      "N05B": 61.9,
+      "N05C": 4.2,
+      "R03": 38.5,
+      "R06": 20.3
+    },
+    "cv": {
+      "M01AB": 0.24,
+      "M01AE": 0.25,
+      "N02BA": 0.29,
+      "N02BE": 0.36,
+      "N05B": 0.36,
+      "N05C": 0.75,
+      "R03": 0.59,
+      "R06": 0.56
+    },
+    "zero_day_pct": {
+      "M01AB": 1.9,
+      "M01AE": 1.7,
+      "N02BA": 3.7,
+      "N02BE": 1.2,
+      "N05B": 2.0,
+      "N05C": 67.9,
+      "R03": 23.0,
+      "R06": 12.2
+    },
+    "outlier_days_pct": {
+      "M01AB": 1.2,
+      "M01AE": 1.9,
+      "N02BA": 1.5,
+      "N02BE": 2.3,
+      "N05B": 2.3,
+      "N05C": 7.6,
+      "R03": 5.9,
+      "R06": 3.8
+    },
+    "dow_index": {
+      "0": {
+        "M01AB": 1.0,
+        "M01AE": 0.95,
+        "N02BA": 1.0,
+        "N02BE": 0.98,
+        "N05B": 1.04,
+        "N05C": 1.04,
+        "R03": 1.08,
+        "R06": 1.0
+      },
+      "1": {
+        "M01AB": 1.0,
+        "M01AE": 0.91,
+        "N02BA": 1.09,
+        "N02BE": 0.95,
+        "N05B": 1.09,
+        "N05C": 1.23,
+        "R03": 0.98,
+        "R06": 1.05
+      },
+      "2": {
+        "M01AB": 0.95,
+        "M01AE": 0.95,
+        "N02BA": 0.97,
+        "N02BE": 0.94,
+        "N05B": 1.14,
+        "N05C": 1.1,
+        "R03": 0.99,
+        "R06": 0.92
+      },
+      "3": {
+        "M01AB": 0.9,
+        "M01AE": 0.93,
+        "N02BA": 0.95,
+        "N02BE": 0.94,
+        "N05B": 0.98,
+        "N05C": 0.86,
+        "R03": 0.96,
+        "R06": 0.9
+      },
+      "4": {
+        "M01AB": 0.95,
+        "M01AE": 0.95,
+        "N02BA": 1.0,
+        "N02BE": 0.96,
+        "N05B": 1.12,
+        "N05C": 1.28,
+        "R03": 1.06,
+        "R06": 0.97
+      },
+      "5": {
+        "M01AB": 1.14,
+        "M01AE": 1.12,
+        "N02BA": 1.08,
+        "N02BE": 1.12,
+        "N05B": 0.97,
+        "N05C": 0.92,
+        "R03": 0.98,
+        "R06": 1.13
+      },
+      "6": {
+        "M01AB": 1.05,
+        "M01AE": 1.18,
+        "N02BA": 0.9,
+        "N02BE": 1.12,
+        "N05B": 0.65,
+        "N05C": 0.56,
+        "R03": 0.95,
+        "R06": 1.03
+      }
+    },
+    "month_index": {
+      "1": {
+        "M01AB": 1.05,
+        "M01AE": 1.18,
+        "N02BA": 1.24,
+        "N02BE": 1.37,
+        "N05B": 1.27,
+        "N05C": 1.37,
+        "R03": 1.27,
+        "R06": 0.58
+      },
+      "2": {
+        "M01AB": 0.96,
+        "M01AE": 1.14,
+        "N02BA": 1.19,
+        "N02BE": 1.16,
+        "N05B": 1.01,
+        "N05C": 0.99,
+        "R03": 1.18,
+        "R06": 0.64
+      },
+      "3": {
+        "M01AB": 0.95,
+        "M01AE": 0.98,
+        "N02BA": 1.02,
+        "N02BE": 1.0,
+        "N05B": 0.9,
+        "N05C": 1.0,
+        "R03": 1.14,
+        "R06": 1.18
+      },
+      "4": {
+        "M01AB": 1.01,
+        "M01AE": 0.92,
+        "N02BA": 0.91,
+        "N02BE": 0.81,
+        "N05B": 0.89,
+        "N05C": 0.79,
+        "R03": 0.99,
+        "R06": 1.7
+      },
+      "5": {
+        "M01AB": 0.99,
+        "M01AE": 0.92,
+        "N02BA": 0.97,
+        "N02BE": 0.77,
+        "N05B": 0.86,
+        "N05C": 1.06,
+        "R03": 0.92,
+        "R06": 1.68
+      },
+      "6": {
+        "M01AB": 0.92,
+        "M01AE": 0.93,
+        "N02BA": 0.99,
+        "N02BE": 0.68,
+        "N05B": 0.9,
+        "N05C": 0.9,
+        "R03": 0.78,
+        "R06": 1.55
+      },
+      "7": {
+        "M01AB": 1.04,
+        "M01AE": 0.94,
+        "N02BA": 0.86,
+        "N02BE": 0.64,
+        "N05B": 0.94,
+        "N05C": 0.94,
+        "R03": 0.47,
+        "R06": 1.15
+      },
+      "8": {
+        "M01AB": 1.09,
+        "M01AE": 0.97,
+        "N02BA": 0.93,
+        "N02BE": 0.7,
+        "N05B": 1.03,
+        "N05C": 0.9,
+        "R03": 0.58,
+        "R06": 0.95
+      },
+      "9": {
+        "M01AB": 1.01,
+        "M01AE": 1.03,
+        "N02BA": 0.87,
+        "N02BE": 1.12,
+        "N05B": 1.03,
+        "N05C": 0.88,
+        "R03": 0.88,
+        "R06": 0.86
+      },
+      "10": {
+        "M01AB": 0.97,
+        "M01AE": 0.97,
+        "N02BA": 1.0,
+        "N02BE": 1.36,
+        "N05B": 1.05,
+        "N05C": 0.89,
+        "R03": 1.22,
+        "R06": 0.7
+      },
+      "11": {
+        "M01AB": 1.03,
+        "M01AE": 1.01,
+        "N02BA": 1.1,
+        "N02BE": 1.1,
+        "N05B": 1.05,
+        "N05C": 1.21,
+        "R03": 1.17,
+        "R06": 0.54
+      },
+      "12": {
+        "M01AB": 0.97,
+        "M01AE": 1.01,
+        "N02BA": 0.92,
+        "N02BE": 1.3,
+        "N05B": 1.07,
+        "N05C": 1.07,
+        "R03": 1.39,
+        "R06": 0.47
+      }
+    },
+    "annual_total": {
+      "2014": {
+        "M01AB": 1453.0,
+        "M01AE": 1264.0,
+        "N02BA": 1610.0,
+        "N02BE": 9257.0,
+        "N05B": 4302.0,
+        "N05C": 276.0,
+        "R03": 1231.0,
+        "R06": 800.0
+      },
+      "2015": {
+        "M01AB": 1880.0,
+        "M01AE": 1483.0,
+        "N02BA": 1598.0,
+        "N02BE": 11862.0,
+        "N05B": 2938.0,
+        "N05C": 157.0,
+        "R03": 1723.0,
+        "R06": 982.0
+      },
+      "2016": {
+        "M01AB": 2106.0,
+        "M01AE": 1588.0,
+        "N02BA": 1653.0,
+        "N02BE": 13254.0,
+        "N05B": 3146.0,
+        "N05C": 208.0,
+        "R03": 2133.0,
+        "R06": 1060.0
+      },
+      "2017": {
+        "M01AB": 1843.0,
+        "M01AE": 1383.0,
+        "N02BA": 1287.0,
+        "N02BE": 9233.0,
+        "N05B": 2547.0,
+        "N05C": 178.0,
+        "R03": 1887.0,
+        "R06": 988.0
+      },
+      "2018": {
+        "M01AB": 1820.0,
+        "M01AE": 1416.0,
+        "N02BA": 1142.0,
+        "N02BE": 11476.0,
+        "N05B": 3307.0,
+        "N05C": 237.0,
+        "R03": 2703.0,
+        "R06": 1204.0
+      },
+      "2019": {
+        "M01AB": 1477.0,
+        "M01AE": 1052.0,
+        "N02BA": 858.0,
+        "N02BE": 7642.0,
+        "N05B": 2339.0,
+        "N05C": 192.0,
+        "R03": 1887.0,
+        "R06": 1066.0
+      }
+    },
+    "corr": {
+      "M01AB": {
+        "M01AB": 1.0,
+        "M01AE": 0.21,
+        "N02BA": 0.13,
+        "N02BE": 0.2,
+        "N05B": -0.09,
+        "N05C": -0.02,
+        "R03": 0.14,
+        "R06": 0.07
+      },
+      "M01AE": {
+        "M01AB": 0.21,
+        "M01AE": 1.0,
+        "N02BA": 0.22,
+        "N02BE": 0.42,
+        "N05B": 0.07,
+        "N05C": 0.02,
+        "R03": 0.21,
+        "R06": -0.12
+      },
+      "N02BA": {
+        "M01AB": 0.13,
+        "M01AE": 0.22,
+        "N02BA": 1.0,
+        "N02BE": 0.31,
+        "N05B": 0.29,
+        "N05C": 0.08,
+        "R03": -0.03,
+        "R06": -0.21
+      },
+      "N02BE": {
+        "M01AB": 0.2,
+        "M01AE": 0.42,
+        "N02BA": 0.31,
+        "N02BE": 1.0,
+        "N05B": 0.12,
+        "N05C": 0.08,
+        "R03": 0.44,
+        "R06": -0.43
+      },
+      "N05B": {
+        "M01AB": -0.09,
+        "M01AE": 0.07,
+        "N02BA": 0.29,
+        "N02BE": 0.12,
+        "N05B": 1.0,
+        "N05C": 0.27,
+        "R03": 0.03,
+        "R06": -0.22
+      },
+      "N05C": {
+        "M01AB": -0.02,
+        "M01AE": 0.02,
+        "N02BA": 0.08,
+        "N02BE": 0.08,
+        "N05B": 0.27,
+        "N05C": 1.0,
+        "R03": 0.14,
+        "R06": -0.11
+      },
+      "R03": {
+        "M01AB": 0.14,
+        "M01AE": 0.21,
+        "N02BA": -0.03,
+        "N02BE": 0.44,
+        "N05B": 0.03,
+        "N05C": 0.14,
+        "R03": 1.0,
+        "R06": -0.1
+      },
+      "R06": {
+        "M01AB": 0.07,
+        "M01AE": -0.12,
+        "N02BA": -0.21,
+        "N02BE": -0.43,
+        "N05B": -0.22,
+        "N05C": -0.11,
+        "R03": -0.1,
+        "R06": 1.0
+      }
+    }
+  },
+  "split": {
+    "train": "2014-01 to 2017-12 (tuning fit)",
+    "validation": "2018",
+    "test": "2019-01 to last full week (Oct 2019)",
+    "n_train_weeks": 208,
+    "n_val_weeks": 53,
+    "n_test_weeks": 39
+  },
+  "best_hyperparameters": {
+    "M01AB": {
+      "Linear Regression": {},
+      "Random Forest": {
+        "n_estimators": 200,
+        "max_depth": 4,
+        "min_samples_leaf": 1
+      },
+      "XGBoost": {
+        "n_estimators": 150,
+        "max_depth": 2,
+        "learning_rate": 0.03,
+        "subsample": 0.8
+      }
+    },
+    "M01AE": {
+      "Linear Regression": {},
+      "Random Forest": {
+        "n_estimators": 200,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "XGBoost": {
+        "n_estimators": 150,
+        "max_depth": 2,
+        "learning_rate": 0.1,
+        "subsample": 0.8
+      }
+    },
+    "N02BA": {
+      "Linear Regression": {},
+      "Random Forest": {
+        "n_estimators": 200,
+        "max_depth": 4,
+        "min_samples_leaf": 3
+      },
+      "XGBoost": {
+        "n_estimators": 150,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "subsample": 0.8
+      }
+    },
+    "N02BE": {
+      "Linear Regression": {},
+      "Random Forest": {
+        "n_estimators": 200,
+        "max_depth": 4,
+        "min_samples_leaf": 1
+      },
+      "XGBoost": {
+        "n_estimators": 150,
+        "max_depth": 2,
+        "learning_rate": 0.03,
+        "subsample": 0.8
+      }
+    },
+    "N05B": {
+      "Linear Regression": {},
+      "Random Forest": {
+        "n_estimators": 200,
+        "max_depth": 4,
+        "min_samples_leaf": 1
+      },
+      "XGBoost": {
+        "n_estimators": 150,
+        "max_depth": 2,
+        "learning_rate": 0.03,
+        "subsample": 0.8
+      }
+    },
+    "N05C": {
+      "Linear Regression": {},
+      "Random Forest": {
+        "n_estimators": 200,
+        "max_depth": null,
+        "min_samples_leaf": 3
+      },
+      "XGBoost": {
+        "n_estimators": 150,
+        "max_depth": 2,
+        "learning_rate": 0.1,
+        "subsample": 0.8
+      }
+    },
+    "R03": {
+      "Linear Regression": {},
+      "Random Forest": {
+        "n_estimators": 200,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "XGBoost": {
+        "n_estimators": 150,
+        "max_depth": 2,
+        "learning_rate": 0.1,
+        "subsample": 0.8
+      }
+    },
+    "R06": {
+      "Linear Regression": {},
+      "Random Forest": {
+        "n_estimators": 400,
+        "max_depth": 4,
+        "min_samples_leaf": 1
+      },
+      "XGBoost": {
+        "n_estimators": 150,
+        "max_depth": 2,
+        "learning_rate": 0.03,
+        "subsample": 0.8
+      }
+    }
+  },
+  "pooled_metrics": [
+    {
+      "model": "XGBoost",
+      "MAE": 10.908,
+      "RMSE": 18.673,
+      "MAPE": 29.579,
+      "WAPE": 20.613
+    },
+    {
+      "model": "Random Forest",
+      "MAE": 10.969,
+      "RMSE": 19.463,
+      "MAPE": 29.178,
+      "WAPE": 20.727
+    },
+    {
+      "model": "Linear Regression",
+      "MAE": 11.35,
+      "RMSE": 19.791,
+      "MAPE": 29.927,
+      "WAPE": 21.446
+    },
+    {
+      "model": "Naive (last week)",
+      "MAE": 12.614,
+      "RMSE": 21.322,
+      "MAPE": 36.184,
+      "WAPE": 23.836
+    },
+    {
+      "model": "Moving average (4 wk)",
+      "MAE": 13.067,
+      "RMSE": 25.19,
+      "MAPE": 34.626,
+      "WAPE": 24.692
+    }
+  ],
+  "per_drug_metrics": [
+    {
+      "drug": "M01AB",
+      "model": "Linear Regression",
+      "MAE": 5.74,
+      "RMSE": 7.721,
+      "MAPE": 15.149,
+      "WAPE": 15.161
+    },
+    {
+      "drug": "M01AB",
+      "model": "Random Forest",
+      "MAE": 5.307,
+      "RMSE": 7.295,
+      "MAPE": 14.137,
+      "WAPE": 14.017
+    },
+    {
+      "drug": "M01AB",
+      "model": "XGBoost",
+      "MAE": 5.505,
+      "RMSE": 7.596,
+      "MAPE": 14.695,
+      "WAPE": 14.539
+    },
+    {
+      "drug": "M01AB",
+      "model": "Naive (last week)",
+      "MAE": 7.927,
+      "RMSE": 10.201,
+      "MAPE": 21.237,
+      "WAPE": 20.936
+    },
+    {
+      "drug": "M01AB",
+      "model": "Moving average (4 wk)",
+      "MAE": 5.638,
+      "RMSE": 7.892,
+      "MAPE": 15.284,
+      "WAPE": 14.89
+    },
+    {
+      "drug": "M01AE",
+      "model": "Linear Regression",
+      "MAE": 7.423,
+      "RMSE": 9.195,
+      "MAPE": 29.409,
+      "WAPE": 27.528
+    },
+    {
+      "drug": "M01AE",
+      "model": "Random Forest",
+      "MAE": 7.857,
+      "RMSE": 10.3,
+      "MAPE": 30.951,
+      "WAPE": 29.138
+    },
+    {
+      "drug": "M01AE",
+      "model": "XGBoost",
+      "MAE": 8.083,
+      "RMSE": 10.847,
+      "MAPE": 31.044,
+      "WAPE": 29.974
+    },
+    {
+      "drug": "M01AE",
+      "model": "Naive (last week)",
+      "MAE": 7.375,
+      "RMSE": 9.323,
+      "MAPE": 29.322,
+      "WAPE": 27.348
+    },
+    {
+      "drug": "M01AE",
+      "model": "Moving average (4 wk)",
+      "MAE": 7.648,
+      "RMSE": 10.345,
+      "MAPE": 30.102,
+      "WAPE": 28.361
+    },
+    {
+      "drug": "N02BA",
+      "model": "Linear Regression",
+      "MAE": 4.41,
+      "RMSE": 5.102,
+      "MAPE": 22.016,
+      "WAPE": 20.045
+    },
+    {
+      "drug": "N02BA",
+      "model": "Random Forest",
+      "MAE": 4.26,
+      "RMSE": 4.966,
+      "MAPE": 20.162,
+      "WAPE": 19.364
+    },
+    {
+      "drug": "N02BA",
+      "model": "XGBoost",
+      "MAE": 4.453,
+      "RMSE": 5.475,
+      "MAPE": 21.095,
+      "WAPE": 20.241
+    },
+    {
+      "drug": "N02BA",
+      "model": "Naive (last week)",
+      "MAE": 4.864,
+      "RMSE": 6.021,
+      "MAPE": 24.155,
+      "WAPE": 22.111
+    },
+    {
+      "drug": "N02BA",
+      "model": "Moving average (4 wk)",
+      "MAE": 4.008,
+      "RMSE": 4.888,
+      "MAPE": 19.159,
+      "WAPE": 18.219
+    },
+    {
+      "drug": "N02BE",
+      "model": "Linear Regression",
+      "MAE": 34.403,
+      "RMSE": 44.582,
+      "MAPE": 17.369,
+      "WAPE": 17.556
+    },
+    {
+      "drug": "N02BE",
+      "model": "Random Forest",
+      "MAE": 31.715,
+      "RMSE": 43.703,
+      "MAPE": 16.123,
+      "WAPE": 16.185
+    },
+    {
+      "drug": "N02BE",
+      "model": "XGBoost",
+      "MAE": 29.495,
+      "RMSE": 40.019,
+      "MAPE": 14.852,
+      "WAPE": 15.052
+    },
+    {
+      "drug": "N02BE",
+      "model": "Naive (last week)",
+      "MAE": 37.608,
+      "RMSE": 47.544,
+      "MAPE": 19.269,
+      "WAPE": 19.192
+    },
+    {
+      "drug": "N02BE",
+      "model": "Moving average (4 wk)",
+      "MAE": 43.998,
+      "RMSE": 61.225,
+      "MAPE": 21.616,
+      "WAPE": 22.453
+    },
+    {
+      "drug": "N05B",
+      "model": "Linear Regression",
+      "MAE": 10.671,
+      "RMSE": 13.207,
+      "MAPE": 19.123,
+      "WAPE": 17.795
+    },
+    {
+      "drug": "N05B",
+      "model": "Random Forest",
+      "MAE": 10.408,
+      "RMSE": 12.119,
+      "MAPE": 18.436,
+      "WAPE": 17.357
+    },
+    {
+      "drug": "N05B",
+      "model": "XGBoost",
+      "MAE": 10.787,
+      "RMSE": 12.565,
+      "MAPE": 18.89,
+      "WAPE": 17.988
+    },
+    {
+      "drug": "N05B",
+      "model": "Naive (last week)",
+      "MAE": 11.969,
+      "RMSE": 14.876,
+      "MAPE": 21.294,
+      "WAPE": 19.961
+    },
+    {
+      "drug": "N05B",
+      "model": "Moving average (4 wk)",
+      "MAE": 9.364,
+      "RMSE": 11.686,
+      "MAPE": 16.984,
+      "WAPE": 15.616
+    },
+    {
+      "drug": "N05C",
+      "model": "Linear Regression",
+      "MAE": 2.397,
+      "RMSE": 2.96,
+      "MAPE": 69.348,
+      "WAPE": 48.693
+    },
+    {
+      "drug": "N05C",
+      "model": "Random Forest",
+      "MAE": 2.239,
+      "RMSE": 2.715,
+      "MAPE": 65.395,
+      "WAPE": 45.477
+    },
+    {
+      "drug": "N05C",
+      "model": "XGBoost",
+      "MAE": 2.292,
+      "RMSE": 2.787,
+      "MAPE": 66.555,
+      "WAPE": 46.561
+    },
+    {
+      "drug": "N05C",
+      "model": "Naive (last week)",
+      "MAE": 3.308,
+      "RMSE": 3.86,
+      "MAPE": 104.116,
+      "WAPE": 67.188
+    },
+    {
+      "drug": "N05C",
+      "model": "Moving average (4 wk)",
+      "MAE": 2.506,
+      "RMSE": 3.053,
+      "MAPE": 86.353,
+      "WAPE": 50.911
+    },
+    {
+      "drug": "R03",
+      "model": "Linear Regression",
+      "MAE": 19.507,
+      "RMSE": 26.865,
+      "MAPE": 44.972,
+      "WAPE": 40.324
+    },
+    {
+      "drug": "R03",
+      "model": "Random Forest",
+      "MAE": 19.766,
+      "RMSE": 26.808,
+      "MAPE": 45.093,
+      "WAPE": 40.858
+    },
+    {
+      "drug": "R03",
+      "model": "XGBoost",
+      "MAE": 20.461,
+      "RMSE": 27.461,
+      "MAPE": 46.054,
+      "WAPE": 42.295
+    },
+    {
+      "drug": "R03",
+      "model": "Naive (last week)",
+      "MAE": 20.878,
+      "RMSE": 28.68,
+      "MAPE": 43.697,
+      "WAPE": 43.157
+    },
+    {
+      "drug": "R03",
+      "model": "Moving average (4 wk)",
+      "MAE": 23.688,
+      "RMSE": 29.782,
+      "MAPE": 59.394,
+      "WAPE": 48.964
+    },
+    {
+      "drug": "R06",
+      "model": "Linear Regression",
+      "MAE": 6.246,
+      "RMSE": 8.412,
+      "MAPE": 23.039,
+      "WAPE": 22.859
+    },
+    {
+      "drug": "R06",
+      "model": "Random Forest",
+      "MAE": 6.198,
+      "RMSE": 7.98,
+      "MAPE": 24.056,
+      "WAPE": 22.683
+    },
+    {
+      "drug": "R06",
+      "model": "XGBoost",
+      "MAE": 6.192,
+      "RMSE": 7.926,
+      "MAPE": 24.394,
+      "WAPE": 22.664
+    },
+    {
+      "drug": "R06",
+      "model": "Naive (last week)",
+      "MAE": 6.986,
+      "RMSE": 9.513,
+      "MAPE": 28.12,
+      "WAPE": 25.57
+    },
+    {
+      "drug": "R06",
+      "model": "Moving average (4 wk)",
+      "MAE": 7.687,
+      "RMSE": 10.092,
+      "MAPE": 29.439,
+      "WAPE": 28.135
+    }
+  ],
+  "selected_pooled": {
+    "MAE": 11.454332605961977,
+    "RMSE": 19.900766328871335,
+    "MAPE": 29.463995833462132,
+    "WAPE": 21.644219177250225,
+    "naive_MAE": 12.61440705126282
+  },
+  "best_model_per_drug": [
+    {
+      "drug": "M01AB",
+      "model": "Linear Regression",
+      "val_RMSE": 7.452,
+      "MAE": 5.74,
+      "RMSE": 7.721,
+      "MAPE": 15.149,
+      "WAPE": 15.161
+    },
+    {
+      "drug": "M01AE",
+      "model": "Linear Regression",
+      "val_RMSE": 5.719,
+      "MAE": 7.423,
+      "RMSE": 9.195,
+      "MAPE": 29.409,
+      "WAPE": 27.528
+    },
+    {
+      "drug": "N02BA",
+      "model": "XGBoost",
+      "val_RMSE": 6.129,
+      "MAE": 4.453,
+      "RMSE": 5.475,
+      "MAPE": 21.095,
+      "WAPE": 20.241
+    },
+    {
+      "drug": "N02BE",
+      "model": "Linear Regression",
+      "val_RMSE": 35.833,
+      "MAE": 34.403,
+      "RMSE": 44.582,
+      "MAPE": 17.369,
+      "WAPE": 17.556
+    },
+    {
+      "drug": "N05B",
+      "model": "Linear Regression",
+      "val_RMSE": 15.114,
+      "MAE": 10.671,
+      "RMSE": 13.207,
+      "MAPE": 19.123,
+      "WAPE": 17.795
+    },
+    {
+      "drug": "N05C",
+      "model": "Random Forest",
+      "val_RMSE": 3.955,
+      "MAE": 2.239,
+      "RMSE": 2.715,
+      "MAPE": 65.395,
+      "WAPE": 45.477
+    },
+    {
+      "drug": "R03",
+      "model": "XGBoost",
+      "val_RMSE": 20.922,
+      "MAE": 20.461,
+      "RMSE": 27.461,
+      "MAPE": 46.054,
+      "WAPE": 42.295
+    },
+    {
+      "drug": "R06",
+      "model": "Linear Regression",
+      "val_RMSE": 8.135,
+      "MAE": 6.246,
+      "RMSE": 8.412,
+      "MAPE": 23.039,
+      "WAPE": 22.859
+    }
+  ],
+  "skill_vs_naive_MAE": {
+    "Linear Regression": {
+      "M01AB": 0.276,
+      "M01AE": -0.007,
+      "N02BA": 0.093,
+      "N02BE": 0.085,
+      "N05B": 0.109,
+      "N05C": 0.275,
+      "R03": 0.066,
+      "R06": 0.106
+    },
+    "Moving average (4 wk)": {
+      "M01AB": 0.289,
+      "M01AE": -0.037,
+      "N02BA": 0.176,
+      "N02BE": -0.17,
+      "N05B": 0.218,
+      "N05C": 0.242,
+      "R03": -0.135,
+      "R06": -0.1
+    },
+    "Naive (last week)": {
+      "M01AB": 0.0,
+      "M01AE": 0.0,
+      "N02BA": 0.0,
+      "N02BE": 0.0,
+      "N05B": 0.0,
+      "N05C": 0.0,
+      "R03": 0.0,
+      "R06": 0.0
+    },
+    "Random Forest": {
+      "M01AB": 0.33,
+      "M01AE": -0.065,
+      "N02BA": 0.124,
+      "N02BE": 0.157,
+      "N05B": 0.13,
+      "N05C": 0.323,
+      "R03": 0.053,
+      "R06": 0.113
+    },
+    "XGBoost": {
+      "M01AB": 0.306,
+      "M01AE": -0.096,
+      "N02BA": 0.085,
+      "N02BE": 0.216,
+      "N05B": 0.099,
+      "N05C": 0.307,
+      "R03": 0.02,
+      "R06": 0.114
+    }
+  }
+}
