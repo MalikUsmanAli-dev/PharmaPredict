@@ -38,7 +38,7 @@ Kaggle "Pharma Sales Data" (Milan Zdravkovic): https://www.kaggle.com/milanzdrav
 - GitHub: https://github.com/MalikUsmanAli-dev/PharmaPredict.git
 - Report: `docs/PharmaPredict_Report.docx`   Slides: `docs/PharmaPredict_Presentation.pptx`
 - Power BI file: `powerbi/PharmaPredict.pbix`
-- Live app (optional, bonus): https://<name>.streamlit.app
+- Live app (optional, bonus): https://malikusmanali-dev-pharmapredict-appapp-mwusl5.streamlit.app/
 
 ## Deploying (optional bonus)
 Push the repo to GitHub -> https://share.streamlit.io -> *New app* -> main file `app/app.py`. All needed files (CSVs, model) are in the repo.
